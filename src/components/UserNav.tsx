@@ -105,7 +105,7 @@ export default function UserNav() {
     <div className="flex flex-col gap-1.5 border-t border-zinc-100 p-3 dark:border-zinc-800">
       <Link
         href="/login"
-        className="inline-flex w-full items-center justify-center rounded-lg bg-zinc-900 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-zinc-800 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
+        className="inline-flex w-full items-center justify-center rounded-lg bg-[#2563EB] py-2 text-xs font-semibold text-white! shadow-sm transition-all hover:bg-[#1E40AF]"
       >
         Sign In
       </Link>
