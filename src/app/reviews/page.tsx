@@ -44,14 +44,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
               <li>Restart the dev server.</li>
             </ol>
           </div>
-          <div className="mt-6 flex justify-center gap-3">
-            <Link
-              href="/review"
-              className="rounded-xl bg-zinc-900 px-4 py-2.5 text-xs font-semibold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-900"
-            >
-              Explore Demo Mode (No Setup Required)
-            </Link>
-          </div>
         </div>
       </div>
     );
@@ -84,12 +76,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
               className="rounded-xl border border-zinc-300 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200"
             >
               Create Account
-            </Link>
-            <Link
-              href="/review"
-              className="rounded-xl border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm font-semibold text-blue-700 hover:bg-blue-100 dark:border-blue-900 dark:bg-blue-950/40 dark:text-blue-300"
-            >
-              Try Demo Mode
             </Link>
           </div>
         </div>

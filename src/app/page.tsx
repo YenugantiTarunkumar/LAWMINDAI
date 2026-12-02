@@ -227,7 +227,7 @@ export default async function OverviewPage() {
           <p className="text-xs leading-relaxed">
             Dashboard statistics and private review history require Supabase.
             Configure the Supabase URL and anon key, then sign in to see your
-            saved records here. No sample statistics are shown.
+            saved records here.
           </p>
         </section>
       )}
@@ -376,8 +376,8 @@ export default async function OverviewPage() {
         ) : (
           <div className="rounded-xl border border-slate-200 bg-white p-5 text-xs leading-relaxed text-slate-600">
             {supabaseConfigured
-              ? 'Sign in to see recent saved reviews. You can still try the contract review demo without an account.'
-              : 'Connect Supabase to save private reviews. You can still try the contract review demo without an account.'}
+              ? 'Sign in to see recent saved reviews.'
+              : 'Connect Supabase to save private reviews.'}
             <Link
               href="/review"
               className="ml-1 font-semibold text-blue-800 underline underline-offset-2"

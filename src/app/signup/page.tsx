@@ -98,12 +98,6 @@ export default function SignUpPage() {
             <p className="mt-1">
               To enable sign-ups, set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> in <code>.env.local</code>.
             </p>
-            <Link
-              href="/review"
-              className="mt-2 inline-block font-medium text-amber-800 underline dark:text-amber-300"
-            >
-              Explore API-free Demo Mode instead →
-            </Link>
           </div>
         )}
 
@@ -184,7 +178,7 @@ export default function SignUpPage() {
 
           <p className="text-zinc-400">
             <Link href="/review" className="hover:underline">
-              ← Return to Review / Demo Mode
+              ← Return to Contract Review
             </Link>
           </p>
         </div>
